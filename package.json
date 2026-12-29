@@ -1,0 +1,20 @@
+{
+  "name": "saucedemo-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright end-to-end tests for saucedemo.com",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:headed": "playwright test --headed",
+    "test:update-snapshots": "playwright test --grep @visual --update-snapshots",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
